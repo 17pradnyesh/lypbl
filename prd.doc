@@ -1,0 +1,53 @@
+Product Requirements Document (PRD)
+AI-Based Multi-Plant & Multi-Disease Detection System
+1. Product Overview
+This project aims to build a professional-grade AI-powered agricultural diagnostic system capable
+of detecting diseases across multiple plant types using leaf images. The system supports online
+cloud-based inference and offline edge inference on Raspberry Pi using TensorFlow Lite. It also
+provides leaf health scoring, severity estimation, and environmental stress prediction.
+2. Goals & Objectives
+- Detect 15–25 plant types and 60–90 diseases
+- Provide disease name, confidence score, and severity level
+- Support offline operation on Raspberry Pi
+- Enable real-time image capture and sensor-based stress prediction
+- Be scalable for real agricultural deployment
+3. Target Users
+- Farmers
+- Agricultural students & researchers
+- Smart farming solution providers
+- Academic project evaluators
+4. Core Features
+- Multi-plant, multi-disease detection
+- Leaf health score (0–100)
+- Severity classification (Mild / Moderate / Severe)
+- Spot count & color stress analysis
+- Offline fallback using TensorFlow Lite
+5. Functional Requirements
+- Upload or capture leaf image
+- Perform AI inference
+- Return disease prediction & health metrics
+- Automatically switch to offline model when internet fails
+- Log results for analytics
+6. Non-Functional Requirements
+- Prediction latency < 2 seconds (online)
+- Offline inference latency < 3 seconds
+- Model accuracy > 85%
+- System uptime > 95%
+7. System Constraints
+- Limited edge compute resources
+- Variable image quality
+- Sensor noise and missing data
+8. Success Metrics
+- Accuracy on validation dataset
+- Response time
+- Offline reliability
+- User adoption & feedback
+9. Out of Scope
+- Smart irrigation automation
+- Yield prediction
+- Drone-based scanning
+10. Future Enhancements
+- Pest detection
+- Crop yield estimation
+- Multilingual voice support
+- Mobile app integration
